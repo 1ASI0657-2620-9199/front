@@ -21,6 +21,15 @@ su propio historial Git.
 
 ## Iniciar
 
+Aplicación desplegada: **https://finanzen-2620-9199.eastus2.cloudapp.azure.com/**.
+Puede abrirse desde otra computadora con la laptop del equipo apagada.
+Azure aloja Nginx, las cuatro APIs, Kafka y el acceso HTTPS.
+La cuenta inicial `demo-user` contiene datos sintéticos de demostración:
+ingreso de S/ 1500, gasto de S/ 90, presupuesto al 90 %, una alerta entregada
+y un dispositivo con consumo de 1.5 kWh. El periodo es diciembre de 2026.
+La disponibilidad depende de que la VM esté encendida y conserve crédito estudiantil.
+[Configuración de infraestructura](https://github.com/1ASI0657-2620-9199/back/tree/main/deploy/azure).
+
 Con Docker y Kafka, desde el repositorio hermano back/:
 
 ~~~powershell
