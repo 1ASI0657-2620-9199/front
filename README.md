@@ -4,6 +4,21 @@ Panel de HTML, CSS y JavaScript para Financial Records, Budget, Notification y
 Device Integration. Conserva la identidad visual verde de FinanZen y funciona
 en escritorio y móvil sin compilación ni dependencias de Node en ejecución.
 
+## Repositorio del frontend
+
+El código del panel se publica en
+**[1ASI0657-2620-9199/front](https://github.com/1ASI0657-2620-9199/front)**,
+en la rama `main`, dentro de la organización del proyecto FinanZen.
+
+Archivos principales: [index.html](index.html), [app.js](app.js) y
+[styles.css](styles.css). Las cinco pantallas son Resumen, Presupuestos,
+Alertas, Dispositivos y Reportes.
+
+El backend se mantiene en el repositorio hermano
+[back](https://github.com/1ASI0657-2620-9199/back) y la documentación en
+[report](https://github.com/1ASI0657-2620-9199/report). Cada componente conserva
+su propio historial Git.
+
 ## Iniciar
 
 Con Docker y Kafka, desde el repositorio hermano back/:
@@ -29,10 +44,10 @@ python -m venv .venv
 Abrir http://127.0.0.1:8000. El servidor local sirve el panel y todas las APIs
 desde el mismo origen. No abrir index.html como archivo.
 
-Para una ruta distinta configurar FINANZEN_FRONTEND_PATH. Este incremento
-requiere el backend de la misma rama feature/sprint-2-3-apis-ui, o main después
-de integrar ese backend. El servicio financiero aislado del Sprint 1 no expone
-las nuevas capacidades.
+Para una ruta distinta configurar FINANZEN_FRONTEND_PATH. Usar las versiones de
+`main` de front y back para ejecutar las cuatro capacidades integradas. El panel
+consulta las APIs de registros financieros, presupuestos, notificaciones y
+dispositivos.
 
 ## Pantallas
 
@@ -53,8 +68,8 @@ conserva el identificador de lectura y permite reenviar la última para comproba
 deduplicación. Los costos IoT no se agregan a las transacciones financieras.
 
 Las alertas actuales son dentro de la aplicación y el reporte semanal se consulta
-bajo demanda. Docker Compose y Kafka están implementados. La autenticación real
-y publicación externa siguen pendientes.
+bajo demanda. Docker Compose y Kafka forman parte de la ejecución integrada de
+los servicios. La identidad de demostración se selecciona en Cuenta demo.
 
 ## Validación
 
