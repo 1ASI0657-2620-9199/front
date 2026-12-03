@@ -13,6 +13,9 @@ from playwright.sync_api import expect, sync_playwright
 
 
 def main(base_url: str, channel: str):
+    # A public HTTPS connection can need longer to recover after the deliberately
+    # aborted response than a loopback connection. The app timeout is 15 seconds.
+    expect.set_options(timeout=20000)
     output = Path(__file__).resolve().parents[1] / "reports/browser"
     output.mkdir(parents=True, exist_ok=True)
     user = "browser-" + str(uuid4())[:8]

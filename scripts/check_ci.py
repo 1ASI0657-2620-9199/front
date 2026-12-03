@@ -10,6 +10,8 @@ import time
 
 import httpx
 
+import utils.transport
+import utils.session
 FRONT = Path(__file__).resolve().parents[1]
 BACK = FRONT.parent / "back"
 
